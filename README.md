@@ -94,7 +94,7 @@ jupyter notebook notebooks/Seasonal_Agriculture_Performance_Analysis.ipynb
 python analysis.py
 ## Author
 
-**Ajay Krishna**  
+**Ajay K**  
 College: [Institute of Finance and International Management]  
 AICTE STU ID: [STU6a682c8d337f01785212045]  
 VOIS AICTE Batch1 2026-2027  
